@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="assets/hero.webp" width="100%" alt="Bani Haznevi, AI Engineering student. Hundreds of floating 3D blocks look like chaos until the camera reaches one angle, where they line up into a portrait of Bani and the name. Local LLMs, RAG systems and applied ML that runs on real hardware."/>
-
 <a href="https://www.linkedin.com/in/banihaznevi/"><img src="assets/btn-linkedin.svg" height="48" alt="LinkedIn"/></a>
 &nbsp;
 <a href="https://medium.com/@banihaznevi8"><img src="assets/btn-medium.svg" height="48" alt="Medium"/></a>

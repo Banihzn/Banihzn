@@ -2,7 +2,7 @@
 
 <img src="assets/workspace.svg" width="100%" alt="An AI engineer at a desk at night, training a neural network across three monitors"/>
 
-<a</div>
+</div>
 
 ## About me
 
@@ -12,7 +12,7 @@ I'm a **third-year Artificial Intelligence Engineering student**. I like taking 
 - **I care about:** private AI that runs on your own machine, with no data sent to the cloud
 - **Building now:** local RAG pipelines with semantic search and answers that cite their sources
 
- href="https://www.linkedin.com/in/banihaznevi/"><img src="assets/btn-linkedin.svg" height="48" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/banihaznevi/"><img src="assets/btn-linkedin.svg" height="48" alt="LinkedIn"/></a>
 &nbsp;
 <a href="https://medium.com/@banihaznevi8"><img src="assets/btn-medium.svg" height="48" alt="Medium"/></a>
 &nbsp;

@@ -16,7 +16,7 @@ I'm a **third-year Artificial Intelligence Engineering student**. I like taking 
 - **I care about:** private AI that runs on your own machine, with no data sent to the cloud
 - **Building now:** local RAG pipelines with semantic search and answers that cite their sources
 
-<img src="assets/workspace.webp" width="100%" alt="3D animation of Bani at a desk at night: writing model code, then turning around to wave"/>
+<img src="assets/workspace.svg" width="100%" alt="An AI engineer at a desk at night, training a neural network across three monitors"/>
 
 ## Projects
 
